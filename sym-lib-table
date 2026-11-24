@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "NJM12888")(type "KiCad")(uri "${KIPRJMOD}/lib/NJM12888.kicad_sym")(options "")(descr ""))
+)

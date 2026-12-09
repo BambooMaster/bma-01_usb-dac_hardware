@@ -2,3 +2,5 @@ fp-info-cache
 *-backups/
 *.kicad_prl
 *production*/
+*.kicad_sch.lck
+*.kicad_pcb.lck

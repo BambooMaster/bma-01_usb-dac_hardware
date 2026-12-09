@@ -6357,6 +6357,244 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:VDD"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "VDD"
+				(at 0 3.556 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"VDD\""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "VDD_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "VDD_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:VEE"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "VEE"
+				(at 0 3.556 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"VEE\""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "VEE_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 1.27) (xy -0.762 1.27) (xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+			)
+			(symbol "VEE_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(junction
 		(at 386.08 113.03)
@@ -6417,12 +6655,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "196f5587-6ae8-404a-a345-cfcc17adc26a")
-	)
-	(junction
-		(at 323.85 85.09)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1a4b7316-1365-4312-938a-7b0ad46a081b")
 	)
 	(junction
 		(at 237.49 67.31)
@@ -6659,12 +6891,6 @@
 		(uuid "8b1f26b5-0e80-40f3-bb72-978ea3618f93")
 	)
 	(junction
-		(at 316.23 85.09)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8ccfe505-fb6a-46ad-b1a6-87e7d2ab397f")
-	)
-	(junction
 		(at 72.39 78.74)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6687,12 +6913,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "90373b4c-3805-47e7-878c-bb9439fea712")
-	)
-	(junction
-		(at 323.85 121.92)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "921d6ddd-a484-4a6b-9be2-0ce9166c1724")
 	)
 	(junction
 		(at 326.39 85.09)
@@ -6909,12 +7129,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e845d204-2bbc-4ad3-bfa5-a51f6502bdcb")
-	)
-	(junction
-		(at 316.23 121.92)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e9c3861d-658d-489b-bed4-979858024368")
 	)
 	(junction
 		(at 64.77 43.18)
@@ -7406,16 +7620,6 @@
 	)
 	(wire
 		(pts
-			(xy 316.23 119.38) (xy 316.23 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "12ce90ac-915e-4630-80cb-65bd1b04f6e0")
-	)
-	(wire
-		(pts
 			(xy 346.71 124.46) (xy 354.33 124.46)
 		)
 		(stroke
@@ -7573,16 +7777,6 @@
 			(type default)
 		)
 		(uuid "1d971d76-392d-4084-9253-d25fb6384abf")
-	)
-	(wire
-		(pts
-			(xy 322.58 82.55) (xy 323.85 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1e9e5c50-60b9-420b-ab15-e0b792b159cf")
 	)
 	(wire
 		(pts
@@ -8316,16 +8510,6 @@
 	)
 	(wire
 		(pts
-			(xy 323.85 119.38) (xy 323.85 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4a23efc8-7136-4472-adc1-39921db1d697")
-	)
-	(wire
-		(pts
 			(xy 326.39 90.17) (xy 326.39 99.06)
 		)
 		(stroke
@@ -8396,7 +8580,7 @@
 	)
 	(wire
 		(pts
-			(xy 298.45 85.09) (xy 316.23 85.09)
+			(xy 298.45 85.09) (xy 317.5 85.09)
 		)
 		(stroke
 			(width 0)
@@ -8746,16 +8930,6 @@
 	)
 	(wire
 		(pts
-			(xy 316.23 119.38) (xy 317.5 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "60f8d109-bd0a-47af-9d79-9cf8277c297b")
-	)
-	(wire
-		(pts
 			(xy 106.68 67.31) (xy 116.84 67.31)
 		)
 		(stroke
@@ -8966,16 +9140,6 @@
 	)
 	(wire
 		(pts
-			(xy 298.45 121.92) (xy 316.23 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6dd1bc56-e662-4144-be48-ca734eaf11e7")
-	)
-	(wire
-		(pts
 			(xy 44.45 162.56) (xy 54.61 162.56)
 		)
 		(stroke
@@ -9006,7 +9170,7 @@
 	)
 	(wire
 		(pts
-			(xy 316.23 121.92) (xy 317.5 121.92)
+			(xy 298.45 121.92) (xy 317.5 121.92)
 		)
 		(stroke
 			(width 0)
@@ -9333,16 +9497,6 @@
 			(type default)
 		)
 		(uuid "84b79338-c027-451f-88e6-859fc9172f41")
-	)
-	(wire
-		(pts
-			(xy 322.58 121.92) (xy 323.85 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8503f12d-955e-452e-b6fe-c4d36b8ca0da")
 	)
 	(wire
 		(pts
@@ -9746,16 +9900,6 @@
 	)
 	(wire
 		(pts
-			(xy 317.5 82.55) (xy 316.23 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9f56f0b3-4bf2-47bb-9b35-5d09fdb9f9f3")
-	)
-	(wire
-		(pts
 			(xy 161.29 233.68) (xy 161.29 237.49)
 		)
 		(stroke
@@ -9956,7 +10100,7 @@
 	)
 	(wire
 		(pts
-			(xy 323.85 121.92) (xy 326.39 121.92)
+			(xy 322.58 121.92) (xy 326.39 121.92)
 		)
 		(stroke
 			(width 0)
@@ -10146,16 +10290,6 @@
 	)
 	(wire
 		(pts
-			(xy 323.85 119.38) (xy 322.58 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b7b94ca3-8257-47c3-942d-9506c53dbc38")
-	)
-	(wire
-		(pts
 			(xy 384.81 95.25) (xy 384.81 101.6)
 		)
 		(stroke
@@ -10256,16 +10390,6 @@
 	)
 	(wire
 		(pts
-			(xy 316.23 85.09) (xy 317.5 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b95aebb8-4f62-4867-b06a-1b50590bc3ae")
-	)
-	(wire
-		(pts
 			(xy 212.09 95.25) (xy 246.38 95.25)
 		)
 		(stroke
@@ -10276,7 +10400,7 @@
 	)
 	(wire
 		(pts
-			(xy 323.85 85.09) (xy 326.39 85.09)
+			(xy 322.58 85.09) (xy 326.39 85.09)
 		)
 		(stroke
 			(width 0)
@@ -10453,16 +10577,6 @@
 			(type default)
 		)
 		(uuid "c5da531a-a201-45cb-ae7e-9a7279e1fe86")
-	)
-	(wire
-		(pts
-			(xy 316.23 82.55) (xy 316.23 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c64a24a6-7626-49d1-a6a8-a0387105b42e")
 	)
 	(wire
 		(pts
@@ -10743,16 +10857,6 @@
 			(type default)
 		)
 		(uuid "d6ce9a44-2dc1-47c8-84b9-d73959c98122")
-	)
-	(wire
-		(pts
-			(xy 322.58 85.09) (xy 323.85 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d70deef0-4880-4cf3-8f96-63c663fd06bf")
 	)
 	(wire
 		(pts
@@ -11243,16 +11347,6 @@
 			(type default)
 		)
 		(uuid "f6467a14-8d0d-4863-bdd7-4b6aca1710d4")
-	)
-	(wire
-		(pts
-			(xy 323.85 82.55) (xy 323.85 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f66c0d0a-b417-49c2-949e-f8f64d559b8d")
 	)
 	(wire
 		(pts
@@ -11997,109 +12091,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small")
-		(at 320.04 82.55 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "0696de55-f106-4eb4-b064-e1560b467b46")
-		(property "Reference" "R19"
-			(at 320.04 71.628 90)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Value" "nc"
-			(at 320.04 74.168 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 320.04 82.55 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 320.04 82.55 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor, small symbol"
-			(at 320.04 82.55 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "KLC_S3.3" ""
-			(at 320.04 82.55 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "KLC_S4.1" ""
-			(at 320.04 82.55 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "KLC_S4.2_DVDD" ""
-			(at 320.04 82.55 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "KLC_S4.2_VREG_LX" ""
-			(at 320.04 82.55 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "143ee978-b8f6-42a7-8d77-258007c57bd0")
-		)
-		(pin "1"
-			(uuid "2f761c57-d557-4802-a3b4-fc140620aabc")
-		)
-		(instances
-			(project "BMA-01"
-				(path "/7a8d5756-f83e-4db8-a810-cf2b02db85f0"
-					(reference "R19")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 250.19 82.55 0)
 		(unit 1)
@@ -12161,6 +12152,92 @@
 				(path "/7a8d5756-f83e-4db8-a810-cf2b02db85f0"
 					(reference "#PWR050")
 					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Amplifier_Operational:OPA1656ID")
+		(at 336.55 87.63 0)
+		(mirror x)
+		(unit 2)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "092e15f1-9b93-414c-a345-a417caba70d6")
+		(property "Reference" "U7"
+			(at 342.9 89.916 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "OPA1688"
+			(at 342.9 91.948 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+			(at 336.55 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/opa1656.pdf"
+			(at 336.55 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Dual Ultra-Low-Noise, Low-Distortion, FET-Input, Burr-Brown Audio Operational Amplifiers, SOIC-8"
+			(at 336.55 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "6"
+			(uuid "975301f3-1894-4762-b467-8fd5a8e708db")
+		)
+		(pin "1"
+			(uuid "fbf6190b-a116-4409-b2c9-46002a09b5a8")
+		)
+		(pin "3"
+			(uuid "67f8e25d-2829-4981-b9ef-9f95630ddef3")
+		)
+		(pin "2"
+			(uuid "4a68032b-a5fa-4b62-9bb2-0d59428220d5")
+		)
+		(pin "5"
+			(uuid "eef76d69-535e-410a-8d17-f04d599a0f93")
+		)
+		(pin "8"
+			(uuid "6e561616-02b4-419a-9a8f-48d3e2174aea")
+		)
+		(pin "4"
+			(uuid "08fecbe6-df07-4112-92fb-956ee73be942")
+		)
+		(pin "7"
+			(uuid "b08c7fb4-f4be-42d3-9277-1cbe5adb8bdf")
+		)
+		(instances
+			(project "BMA-01"
+				(path "/7a8d5756-f83e-4db8-a810-cf2b02db85f0"
+					(reference "U7")
+					(unit 2)
 				)
 			)
 		)
@@ -12340,109 +12417,6 @@
 			(project "BMA-01"
 				(path "/7a8d5756-f83e-4db8-a810-cf2b02db85f0"
 					(reference "U2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 320.04 119.38 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "0ce54a0f-d23b-4a1c-90a8-df337d9a0664")
-		(property "Reference" "R20"
-			(at 319.786 109.22 90)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Value" "nc"
-			(at 319.786 111.76 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 320.04 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 320.04 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor, small symbol"
-			(at 320.04 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "KLC_S3.3" ""
-			(at 320.04 119.38 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "KLC_S4.1" ""
-			(at 320.04 119.38 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "KLC_S4.2_DVDD" ""
-			(at 320.04 119.38 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "KLC_S4.2_VREG_LX" ""
-			(at 320.04 119.38 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "c871a36d-cf05-4197-a5eb-bffcfba32144")
-		)
-		(pin "1"
-			(uuid "4e5877cd-4309-4f6b-89fb-fede0cf193bc")
-		)
-		(instances
-			(project "BMA-01"
-				(path "/7a8d5756-f83e-4db8-a810-cf2b02db85f0"
-					(reference "R20")
 					(unit 1)
 				)
 			)
@@ -16923,6 +16897,92 @@
 		)
 	)
 	(symbol
+		(lib_id "Amplifier_Operational:OPA1656ID")
+		(at 336.55 124.46 0)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "50da63ce-bd9d-41d9-8de1-f22619f38381")
+		(property "Reference" "U7"
+			(at 343.662 126.238 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "OPA1688"
+			(at 342.646 128.016 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+			(at 336.55 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/opa1656.pdf"
+			(at 336.55 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Dual Ultra-Low-Noise, Low-Distortion, FET-Input, Burr-Brown Audio Operational Amplifiers, SOIC-8"
+			(at 336.55 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "6"
+			(uuid "0415965b-e4d8-48a7-b8d4-5ff74ab8772e")
+		)
+		(pin "1"
+			(uuid "3fea90ed-c15e-41a1-a0c6-daa33e19bb71")
+		)
+		(pin "3"
+			(uuid "0a7e3ef7-1c23-4ff4-8d09-bfdeb3c72a98")
+		)
+		(pin "2"
+			(uuid "1e12a6d4-3837-448d-bdd1-c6a3d516c583")
+		)
+		(pin "5"
+			(uuid "a9bdd95d-c672-48f4-85fb-da73a448ab33")
+		)
+		(pin "8"
+			(uuid "6e561616-02b4-419a-9a8f-48d3e2174aec")
+		)
+		(pin "4"
+			(uuid "08fecbe6-df07-4112-92fb-956ee73be944")
+		)
+		(pin "7"
+			(uuid "0c30171d-5e79-49d8-a7bb-81e462b0d4ab")
+		)
+		(instances
+			(project "BMA-01"
+				(path "/7a8d5756-f83e-4db8-a810-cf2b02db85f0"
+					(reference "U7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 38.1 52.1712 0)
 		(unit 1)
@@ -18952,6 +19012,72 @@
 		)
 	)
 	(symbol
+		(lib_id "power:VDD")
+		(at 294.64 217.17 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "77c92a97-2093-4572-afea-e4bacfaf64fc")
+		(property "Reference" "#PWR034"
+			(at 294.64 220.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3.8V"
+			(at 294.64 212.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 294.64 217.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 294.64 217.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VDD\""
+			(at 294.64 217.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "6ab0b484-0596-4803-aab4-84633c6b904f")
+		)
+		(instances
+			(project "BMA-01"
+				(path "/7a8d5756-f83e-4db8-a810-cf2b02db85f0"
+					(reference "#PWR034")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Small")
 		(at 246.38 78.74 180)
 		(unit 1)
@@ -20245,92 +20371,6 @@
 				(path "/7a8d5756-f83e-4db8-a810-cf2b02db85f0"
 					(reference "C7")
 					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Amplifier_Operational:OPA1656ID")
-		(at 336.55 124.46 0)
-		(mirror x)
-		(unit 2)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "9009ce65-2e31-4330-96f6-0f2e6e145562")
-		(property "Reference" "U7"
-			(at 342.9 126.746 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "OPA1688"
-			(at 342.9 128.778 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
-			(at 336.55 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/opa1656.pdf"
-			(at 336.55 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Dual Ultra-Low-Noise, Low-Distortion, FET-Input, Burr-Brown Audio Operational Amplifiers, SOIC-8"
-			(at 336.55 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "6"
-			(uuid "0415965b-e4d8-48a7-b8d4-5ff74ab8772c")
-		)
-		(pin "1"
-			(uuid "fbf6190b-a116-4409-b2c9-46002a09b5a8")
-		)
-		(pin "3"
-			(uuid "67f8e25d-2829-4981-b9ef-9f95630ddef3")
-		)
-		(pin "2"
-			(uuid "4a68032b-a5fa-4b62-9bb2-0d59428220d5")
-		)
-		(pin "5"
-			(uuid "a9bdd95d-c672-48f4-85fb-da73a448ab31")
-		)
-		(pin "8"
-			(uuid "6e561616-02b4-419a-9a8f-48d3e2174aea")
-		)
-		(pin "4"
-			(uuid "08fecbe6-df07-4112-92fb-956ee73be942")
-		)
-		(pin "7"
-			(uuid "0c30171d-5e79-49d8-a7bb-81e462b0d4a9")
-		)
-		(instances
-			(project "BMA-01"
-				(path "/7a8d5756-f83e-4db8-a810-cf2b02db85f0"
-					(reference "U7")
-					(unit 2)
 				)
 			)
 		)
@@ -22168,6 +22208,72 @@
 			(project "BMA-01"
 				(path "/7a8d5756-f83e-4db8-a810-cf2b02db85f0"
 					(reference "R28")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VEE")
+		(at 294.64 247.65 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ade917a0-5ff9-4a00-8d2c-f059b871af25")
+		(property "Reference" "#PWR035"
+			(at 294.64 243.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "-3.8V"
+			(at 294.64 252.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 294.64 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 294.64 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VEE\""
+			(at 294.64 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "9576d2e8-d178-4f56-acb9-bcc8fabe09f7")
+		)
+		(instances
+			(project "BMA-01"
+				(path "/7a8d5756-f83e-4db8-a810-cf2b02db85f0"
+					(reference "#PWR035")
 					(unit 1)
 				)
 			)
@@ -24527,92 +24633,6 @@
 			(project "BMA-01"
 				(path "/7a8d5756-f83e-4db8-a810-cf2b02db85f0"
 					(reference "#PWR02")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Amplifier_Operational:OPA1656ID")
-		(at 336.55 87.63 0)
-		(mirror x)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "d233e019-a409-4fe0-b862-529e98d0942d")
-		(property "Reference" "U7"
-			(at 343.662 89.408 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "OPA1688"
-			(at 342.646 91.186 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
-			(at 336.55 87.63 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/opa1656.pdf"
-			(at 336.55 87.63 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Dual Ultra-Low-Noise, Low-Distortion, FET-Input, Burr-Brown Audio Operational Amplifiers, SOIC-8"
-			(at 336.55 87.63 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "6"
-			(uuid "0415965b-e4d8-48a7-b8d4-5ff74ab8772e")
-		)
-		(pin "1"
-			(uuid "fbf6190b-a116-4409-b2c9-46002a09b5aa")
-		)
-		(pin "3"
-			(uuid "67f8e25d-2829-4981-b9ef-9f95630ddef5")
-		)
-		(pin "2"
-			(uuid "4a68032b-a5fa-4b62-9bb2-0d59428220d7")
-		)
-		(pin "5"
-			(uuid "a9bdd95d-c672-48f4-85fb-da73a448ab33")
-		)
-		(pin "8"
-			(uuid "6e561616-02b4-419a-9a8f-48d3e2174aec")
-		)
-		(pin "4"
-			(uuid "08fecbe6-df07-4112-92fb-956ee73be944")
-		)
-		(pin "7"
-			(uuid "0c30171d-5e79-49d8-a7bb-81e462b0d4ab")
-		)
-		(instances
-			(project "BMA-01"
-				(path "/7a8d5756-f83e-4db8-a810-cf2b02db85f0"
-					(reference "U7")
 					(unit 1)
 				)
 			)
